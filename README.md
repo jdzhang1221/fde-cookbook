@@ -1,5 +1,7 @@
 # 🧑‍🍳 The FDE Cookbook
 
+> 🇨🇳 **[中文版](zh-CN/README.md)** · This cookbook is also available in Chinese.
+
 **How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes, each with an app you can run, plus the customer skills code won't teach you.**
 
 [![Stars](https://img.shields.io/github/stars/priyankavergadia/fde-cookbook?style=for-the-badge&logo=github&color=D54852)](https://github.com/priyankavergadia/fde-cookbook/stargazers)
