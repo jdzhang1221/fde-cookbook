@@ -2,7 +2,7 @@
 
 用户对一笔费用有异议。模型挑出账单条目和理由，而「钱要不要动」由代码决定。
 
-[阅读对应配方](../../02-engineering/recipes/1-knowledge-systems/03-support-assistant-credits/README.md)
+[阅读对应配方](../../../02-engineering/recipes/1-knowledge-systems/03-support-assistant-credits/README.md)
 
 ## 运行
 

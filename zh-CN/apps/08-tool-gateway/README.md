@@ -2,7 +2,7 @@
 
 Agent 搜一个工具，网关以用户本人的身份去调它：先校验、写操作要确认、返回裁剪、全程留痕。
 
-[阅读对应配方](../../02-engineering/recipes/2-agents/08-tool-gateway/README.md)
+[阅读对应配方](../../../02-engineering/recipes/2-agents/08-tool-gateway/README.md)
 
 ## 运行
 

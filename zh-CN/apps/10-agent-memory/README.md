@@ -2,7 +2,7 @@
 
 Copilot 记住每个客户的「事实」和每个销售的「习惯」，新值覆盖旧值，并且永远不会把一个客户的笔记带进另一个客户的邮件里。
 
-[阅读对应配方](../../02-engineering/recipes/2-agents/10-agent-memory/README.md)
+[阅读对应配方](../../../02-engineering/recipes/2-agents/10-agent-memory/README.md)
 
 ## 运行
 

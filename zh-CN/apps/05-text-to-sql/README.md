@@ -2,7 +2,7 @@
 
 经理用大白话问销售情况。模型挑一个已定义的指标，SQL 由代码写、权限由代码管、数字由代码填。
 
-[阅读对应配方](../../02-engineering/recipes/1-knowledge-systems/05-text-to-sql/README.md)
+[阅读对应配方](../../../02-engineering/recipes/1-knowledge-systems/05-text-to-sql/README.md)
 
 ## 运行
 

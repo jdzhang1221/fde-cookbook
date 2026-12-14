@@ -2,7 +2,7 @@
 
 一份理赔单进来，代码检查模型读到了什么，凡是可疑的都转给人。
 
-[阅读对应配方](../../02-engineering/recipes/1-knowledge-systems/04-document-extraction-review/README.md)
+[阅读对应配方](../../../02-engineering/recipes/1-knowledge-systems/04-document-extraction-review/README.md)
 
 ## 运行
 

@@ -2,7 +2,7 @@
 
 各团队用自己的 key 调同一个端点；网关持有各家的供应商 key、按团队限流、供应商故障时自动降级，并记录每个团队花了多少。
 
-[阅读对应配方](../../02-engineering/recipes/3-serving-and-cost/13-llm-gateway/README.md)
+[阅读对应配方](../../../02-engineering/recipes/3-serving-and-cost/13-llm-gateway/README.md)
 
 ## 运行
 

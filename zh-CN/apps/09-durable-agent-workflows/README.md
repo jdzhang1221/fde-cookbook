@@ -2,7 +2,7 @@
 
 每张供应商发票跑一条自己的工作流：每一步都落盘，每笔付款都带幂等键，所以崩溃或回包丢失都不会付两次钱。
 
-[阅读对应配方](../../02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md)
+[阅读对应配方](../../../02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md)
 
 ## 运行
 

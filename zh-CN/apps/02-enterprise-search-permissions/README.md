@@ -2,7 +2,7 @@
 
 员工提一个问题，拿到的带引用答案只用他能打开的那些文档构建。
 
-[阅读对应配方](../../02-engineering/recipes/1-knowledge-systems/02-enterprise-search-permissions/README.md)
+[阅读对应配方](../../../02-engineering/recipes/1-knowledge-systems/02-enterprise-search-permissions/README.md)
 
 ## 运行
 

@@ -2,7 +2,7 @@
 
 测试红了，Agent 在一个没有密钥的沙箱里干活，只有通过独立验证器的补丁才会变成 PR。
 
-[阅读对应配方](../../02-engineering/recipes/2-agents/07-coding-agent-ci/README.md)
+[阅读对应配方](../../../02-engineering/recipes/2-agents/07-coding-agent-ci/README.md)
 
 ## 运行
 

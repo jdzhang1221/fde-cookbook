@@ -2,7 +2,7 @@
 
 30 天连载。**30 篇里已发布 13 篇。** 到 12 月 30 日为止每天新增一篇，之后这本手册还会持续更新。
 
-每一篇配方都是一道面试题，用[同样的七步](../seven-step-answer.md)作答。每篇正文都配一个[能直接跑的应用](../../../apps/README.md)，把这同样的七步写成代码。
+每一篇配方都是一道面试题，用[同样的七步](../seven-step-answer.md)作答。每篇正文都配一个[能直接跑的应用](../../apps/README.md)，把这同样的七步写成代码。
 
 凡是已发布的配方，都有完整正文。
 
@@ -13,12 +13,12 @@
 
 | # | 配方 | 正文 | 应用 |
 |---|---|---|---|
-| 01 | [为 8,000 名现场工程师设计一个 AI 助手](1-knowledge-systems/01-answer-framework/README.md) | [📖 阅读](1-knowledge-systems/01-answer-framework/README.md) | [▶ 运行](../../../apps/01-answer-framework/README.md) |
-| 02 | [在 1,000 万份银行文档上做搜索与问答](1-knowledge-systems/02-enterprise-search-permissions/README.md) | [📖 阅读](1-knowledge-systems/02-enterprise-search-permissions/README.md) | [▶ 运行](../../../apps/02-enterprise-search-permissions/README.md) |
-| 03 | [设计一个能发放补偿额度的电信客服助手](1-knowledge-systems/03-support-assistant-credits/README.md) | [📖 阅读](1-knowledge-systems/03-support-assistant-credits/README.md) | [▶ 运行](../../../apps/03-support-assistant-credits/README.md) |
-| 04 | [设计一条每天处理 20 万份理赔文档的流水线](1-knowledge-systems/04-document-extraction-review/README.md) | [📖 阅读](1-knowledge-systems/04-document-extraction-review/README.md) | [▶ 运行](../../../apps/04-document-extraction-review/README.md) |
-| 05 | [为一家零售商的销售数据，在 Slack 里做 Text-to-SQL](1-knowledge-systems/05-text-to-sql/README.md) | [📖 阅读](1-knowledge-systems/05-text-to-sql/README.md) | [▶ 运行](../../../apps/05-text-to-sql/README.md) |
-| 06 | [设计一套永不引用已删除文档的 RAG 摄入流程](1-knowledge-systems/06-index-freshness/README.md) | [📖 阅读](1-knowledge-systems/06-index-freshness/README.md) | [▶ 运行](../../../apps/06-index-freshness/README.md) |
+| 01 | [为 8,000 名现场工程师设计一个 AI 助手](1-knowledge-systems/01-answer-framework/README.md) | [📖 阅读](1-knowledge-systems/01-answer-framework/README.md) | [▶ 运行](../../apps/01-answer-framework/README.md) |
+| 02 | [在 1,000 万份银行文档上做搜索与问答](../../../02-engineering/recipes/1-knowledge-systems/02-enterprise-search-permissions/README.md) | [📖 阅读](../../../02-engineering/recipes/1-knowledge-systems/02-enterprise-search-permissions/README.md) | [▶ 运行](../../apps/02-enterprise-search-permissions/README.md) |
+| 03 | [设计一个能发放补偿额度的电信客服助手](../../../02-engineering/recipes/1-knowledge-systems/03-support-assistant-credits/README.md) | [📖 阅读](../../../02-engineering/recipes/1-knowledge-systems/03-support-assistant-credits/README.md) | [▶ 运行](../../apps/03-support-assistant-credits/README.md) |
+| 04 | [设计一条每天处理 20 万份理赔文档的流水线](../../../02-engineering/recipes/1-knowledge-systems/04-document-extraction-review/README.md) | [📖 阅读](../../../02-engineering/recipes/1-knowledge-systems/04-document-extraction-review/README.md) | [▶ 运行](../../apps/04-document-extraction-review/README.md) |
+| 05 | [为一家零售商的销售数据，在 Slack 里做 Text-to-SQL](../../../02-engineering/recipes/1-knowledge-systems/05-text-to-sql/README.md) | [📖 阅读](../../../02-engineering/recipes/1-knowledge-systems/05-text-to-sql/README.md) | [▶ 运行](../../apps/05-text-to-sql/README.md) |
+| 06 | [设计一套永不引用已删除文档的 RAG 摄入流程](../../../02-engineering/recipes/1-knowledge-systems/06-index-freshness/README.md) | [📖 阅读](../../../02-engineering/recipes/1-knowledge-systems/06-index-freshness/README.md) | [▶ 运行](../../apps/06-index-freshness/README.md) |
 
 <a id="part-2"></a>
 ## 第二部分：Agent
@@ -27,12 +27,12 @@
 
 | # | 配方 | 正文 | 应用 |
 |---|---|---|---|
-| 07 | [设计一个能修好 CI 失败构建的编码 Agent](2-agents/07-coding-agent-ci/README.md) | [📖 阅读](2-agents/07-coding-agent-ci/README.md) | [▶ 运行](../../../apps/07-coding-agent-ci/README.md) |
-| 08 | [在 AI Agent 与 5,000 个内部服务之间设计一个工具网关](2-agents/08-tool-gateway/README.md) | [📖 阅读](2-agents/08-tool-gateway/README.md) | [▶ 运行](../../../apps/08-tool-gateway/README.md) |
-| 09 | [设计一个把发票与采购订单对账的 Agent](2-agents/09-durable-agent-workflows/README.md) | [📖 阅读](2-agents/09-durable-agent-workflows/README.md) | [▶ 运行](../../../apps/09-durable-agent-workflows/README.md) |
-| 10 | [为 3,000 名销售代表使用的销售 Copilot 设计记忆](2-agents/10-agent-memory/README.md) | [📖 阅读](2-agents/10-agent-memory/README.md) | [▶ 运行](../../../apps/10-agent-memory/README.md) |
-| 11 | [设计一个 20 分钟写出带引用简报的研究助手](2-agents/11-multi-agent-research/README.md) | [📖 阅读](2-agents/11-multi-agent-research/README.md) | [▶ 运行](../../../apps/11-multi-agent-research/README.md) |
-| 12 | [为一个能退款 5,000 美元的 AI Agent 设计审批与撤销](2-agents/12-refund-approvals-undo/README.md) | [📖 阅读](2-agents/12-refund-approvals-undo/README.md) | [▶ 运行](../../../apps/12-refund-approvals-undo/README.md) |
+| 07 | [设计一个能修好 CI 失败构建的编码 Agent](../../../02-engineering/recipes/2-agents/07-coding-agent-ci/README.md) | [📖 阅读](../../../02-engineering/recipes/2-agents/07-coding-agent-ci/README.md) | [▶ 运行](../../apps/07-coding-agent-ci/README.md) |
+| 08 | [在 AI Agent 与 5,000 个内部服务之间设计一个工具网关](../../../02-engineering/recipes/2-agents/08-tool-gateway/README.md) | [📖 阅读](../../../02-engineering/recipes/2-agents/08-tool-gateway/README.md) | [▶ 运行](../../apps/08-tool-gateway/README.md) |
+| 09 | [设计一个把发票与采购订单对账的 Agent](../../../02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md) | [📖 阅读](../../../02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md) | [▶ 运行](../../apps/09-durable-agent-workflows/README.md) |
+| 10 | [为 3,000 名销售代表使用的销售 Copilot 设计记忆](../../../02-engineering/recipes/2-agents/10-agent-memory/README.md) | [📖 阅读](../../../02-engineering/recipes/2-agents/10-agent-memory/README.md) | [▶ 运行](../../apps/10-agent-memory/README.md) |
+| 11 | [设计一个 20 分钟写出带引用简报的研究助手](../../../02-engineering/recipes/2-agents/11-multi-agent-research/README.md) | [📖 阅读](../../../02-engineering/recipes/2-agents/11-multi-agent-research/README.md) | [▶ 运行](../../apps/11-multi-agent-research/README.md) |
+| 12 | [为一个能退款 5,000 美元的 AI Agent 设计审批与撤销](../../../02-engineering/recipes/2-agents/12-refund-approvals-undo/README.md) | [📖 阅读](../../../02-engineering/recipes/2-agents/12-refund-approvals-undo/README.md) | [▶ 运行](../../apps/12-refund-approvals-undo/README.md) |
 
 <a id="part-3"></a>
 ## 第三部分：服务化、延迟与成本
@@ -41,7 +41,7 @@
 
 | # | 配方 | 正文 | 应用 |
 |---|---|---|---|
-| 13 | [为 40 个团队、3 家模型供应商设计一个统一的 LLM 网关](3-serving-and-cost/13-llm-gateway/README.md) | [📖 阅读](3-serving-and-cost/13-llm-gateway/README.md) | [▶ 运行](../../../apps/13-llm-gateway/README.md) |
+| 13 | [为 40 个团队、3 家模型供应商设计一个统一的 LLM 网关](../../../02-engineering/recipes/3-serving-and-cost/13-llm-gateway/README.md) | [📖 阅读](../../../02-engineering/recipes/3-serving-and-cost/13-llm-gateway/README.md) | [▶ 运行](../../apps/13-llm-gateway/README.md) |
 | 14 | 以每秒 2,000 次请求服务一个开源权重模型：需要多少张 GPU？ | 📅 12 月 14 日发布 | 12 月 14 日 |
 | 15 | 设计一个 800 毫秒内回复的诊所电话 Agent | 📅 12 月 15 日发布 | 12 月 15 日 |
 | 16 | 在不掉质量的前提下，把每月 40 万美元的模型 API 账单砍掉一半 | 📅 12 月 16 日发布 | 12 月 16 日 |

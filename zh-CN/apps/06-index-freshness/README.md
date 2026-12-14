@@ -2,7 +2,7 @@
 
 某份制度在源端被删掉了，即使它的切片还在索引里，助手也不会再引用它。
 
-[阅读对应配方](../../02-engineering/recipes/1-knowledge-systems/06-index-freshness/README.md)
+[阅读对应配方](../../../02-engineering/recipes/1-knowledge-systems/06-index-freshness/README.md)
 
 ## 运行
 

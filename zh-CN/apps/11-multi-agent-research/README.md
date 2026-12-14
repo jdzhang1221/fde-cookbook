@@ -2,7 +2,7 @@
 
 六个读者在时间预算内分头研究一家目标公司，简报里只保留那些能在已存来源中逐字对上的句子。
 
-[阅读对应配方](../../02-engineering/recipes/2-agents/11-multi-agent-research/README.md)
+[阅读对应配方](../../../02-engineering/recipes/2-agents/11-multi-agent-research/README.md)
 
 ## 运行
 

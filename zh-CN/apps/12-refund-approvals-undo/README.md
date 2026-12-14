@@ -2,7 +2,7 @@
 
 Agent 提出退款，谁必须签批由代码决定；每笔退款按它已经走到哪一步，可以取消、撤回或转催收。
 
-[阅读对应配方](../../02-engineering/recipes/2-agents/12-refund-approvals-undo/README.md)
+[阅读对应配方](../../../02-engineering/recipes/2-agents/12-refund-approvals-undo/README.md)
 
 ## 运行
 
